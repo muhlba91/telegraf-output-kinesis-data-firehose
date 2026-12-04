@@ -1,0 +1,6 @@
+[global]
+disable = ["MD013", "MD057"]
+exclude = ["CHANGELOG.md", "LICENSE.md", "build"]
+
+[MD033]
+allowed-elements = ["a", "img"]
