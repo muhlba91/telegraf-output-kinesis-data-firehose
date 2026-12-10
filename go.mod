@@ -4,7 +4,7 @@ go 1.27.5
 
 require (
 	github.com/aws/aws-sdk-go-v2 v1.49.1
-	github.com/aws/aws-sdk-go-v2/service/firehose v1.52.16
+	github.com/aws/aws-sdk-go-v2/service/firehose v1.53.0
 	github.com/influxdata/telegraf v1.40.4
 	github.com/stretchr/testify v1.12.1
 )
