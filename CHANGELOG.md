@@ -1,6 +1,13 @@
 # Changelog
 
 
+## [3.6.4](https://github.com/muhlba91/telegraf-output-kinesis-data-firehose/compare/v3.6.3...v3.6.4) (2026-12-12)
+
+
+### Miscellaneous Chores
+
+* **deps:** update dependency rumdl to v0.4.2 ([66df90a](https://github.com/muhlba91/telegraf-output-kinesis-data-firehose/commit/66df90a4da9bbe1eaaa0ef08f75d776385557781))
+
 ## [3.6.3](https://github.com/muhlba91/telegraf-output-kinesis-data-firehose/compare/v3.6.2...v3.6.3) (2026-12-11)
 
 
