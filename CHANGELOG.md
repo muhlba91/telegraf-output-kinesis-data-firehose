@@ -1,6 +1,23 @@
 # Changelog
 
 
+## [3.6.4](https://github.com/muhlba91/telegraf-output-kinesis-data-firehose/compare/v3.6.3...v3.6.4) (2026-12-19)
+
+
+### Miscellaneous Chores
+
+* **deps:** update aws-sdk-go-v2 monorepo ([c8b6aec](https://github.com/muhlba91/telegraf-output-kinesis-data-firehose/commit/c8b6aec5d2fe9ffe2810d4f141fc2b1e469c1727))
+* **deps:** update aws-sdk-go-v2 monorepo ([8fda412](https://github.com/muhlba91/telegraf-output-kinesis-data-firehose/commit/8fda412bd83c5ed5f5b62601bd90389a1e53a381))
+* **deps:** update aws-sdk-go-v2 monorepo ([0c52757](https://github.com/muhlba91/telegraf-output-kinesis-data-firehose/commit/0c52757884021e2e6d755f8f1afa8ba5204ea2b5))
+* **deps:** update dependency rumdl to v0.4.2 ([66df90a](https://github.com/muhlba91/telegraf-output-kinesis-data-firehose/commit/66df90a4da9bbe1eaaa0ef08f75d776385557781))
+* **deps:** update github/codeql-action action to v4.39.7 ([23a2f1c](https://github.com/muhlba91/telegraf-output-kinesis-data-firehose/commit/23a2f1ca0381d958aa5e99884791bc83b05d1821))
+* **deps:** update googleapis/release-please-action digest to 27f1e90 ([0a3c11e](https://github.com/muhlba91/telegraf-output-kinesis-data-firehose/commit/0a3c11e42b0cb39079b92cf3a0d327a84e97b712))
+* **deps:** update googleapis/release-please-action digest to 551209b ([217e47a](https://github.com/muhlba91/telegraf-output-kinesis-data-firehose/commit/217e47aa1f92d5e5d0fb59cb5aac9075ccd0dbbc))
+* **deps:** update jdx/mise-action action to v5.6.1 ([d3c7d73](https://github.com/muhlba91/telegraf-output-kinesis-data-firehose/commit/d3c7d73b3ed82e55b635361c9dbb20b9fb8e85af))
+* **deps:** update jdx/mise-action action to v5.6.2 ([c9b5b1d](https://github.com/muhlba91/telegraf-output-kinesis-data-firehose/commit/c9b5b1d96d338397f0d6c2a895ac2f3a3ac904e6))
+* **deps:** update module github.com/influxdata/telegraf to v1.41.0 ([b30ee2c](https://github.com/muhlba91/telegraf-output-kinesis-data-firehose/commit/b30ee2c6d065ac9280ef4dec2847f1c93adc4047))
+* **deps:** update step-security/harden-runner action to v2.24.1 ([48cb12a](https://github.com/muhlba91/telegraf-output-kinesis-data-firehose/commit/48cb12a3f43d8c40d425c0fa99fc249c46e2c058))
+
 ## [3.6.3](https://github.com/muhlba91/telegraf-output-kinesis-data-firehose/compare/v3.6.2...v3.6.3) (2026-12-11)
 
 
