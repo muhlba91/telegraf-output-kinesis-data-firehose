@@ -1,6 +1,38 @@
 # Changelog
 
 
+## [3.6.4](https://github.com/muhlba91/telegraf-output-kinesis-data-firehose/compare/v3.6.3...v3.6.4) (2027-01-02)
+
+
+### Miscellaneous Chores
+
+* **deps:** update aws-sdk-go-v2 monorepo ([d1c8a5d](https://github.com/muhlba91/telegraf-output-kinesis-data-firehose/commit/d1c8a5da5af29fd96cce1f52734bdfacb9b5eb1a))
+* **deps:** update aws-sdk-go-v2 monorepo ([7198855](https://github.com/muhlba91/telegraf-output-kinesis-data-firehose/commit/7198855ea041484c0ce4787e1dadc6affa82492c))
+* **deps:** update aws-sdk-go-v2 monorepo ([9e86851](https://github.com/muhlba91/telegraf-output-kinesis-data-firehose/commit/9e8685181501c2ab5a64c242ad0a1ba295ceca46))
+* **deps:** update aws-sdk-go-v2 monorepo ([243f2c4](https://github.com/muhlba91/telegraf-output-kinesis-data-firehose/commit/243f2c4e7e266fb8ba108079603f4835dbe26381))
+* **deps:** update aws-sdk-go-v2 monorepo ([c8b6aec](https://github.com/muhlba91/telegraf-output-kinesis-data-firehose/commit/c8b6aec5d2fe9ffe2810d4f141fc2b1e469c1727))
+* **deps:** update aws-sdk-go-v2 monorepo ([8fda412](https://github.com/muhlba91/telegraf-output-kinesis-data-firehose/commit/8fda412bd83c5ed5f5b62601bd90389a1e53a381))
+* **deps:** update aws-sdk-go-v2 monorepo ([0c52757](https://github.com/muhlba91/telegraf-output-kinesis-data-firehose/commit/0c52757884021e2e6d755f8f1afa8ba5204ea2b5))
+* **deps:** update dependency goreleaser to v2.20.7 ([dc36495](https://github.com/muhlba91/telegraf-output-kinesis-data-firehose/commit/dc36495a0f21d8bbeec223ffe1eda5f322b65f0f))
+* **deps:** update dependency rumdl to v0.4.2 ([66df90a](https://github.com/muhlba91/telegraf-output-kinesis-data-firehose/commit/66df90a4da9bbe1eaaa0ef08f75d776385557781))
+* **deps:** update dependency rumdl to v0.4.3 ([ba6bb63](https://github.com/muhlba91/telegraf-output-kinesis-data-firehose/commit/ba6bb635ea1273c06c4e7c92cca9060f9bafee69))
+* **deps:** update dependency rumdl to v0.4.4 ([a0c3400](https://github.com/muhlba91/telegraf-output-kinesis-data-firehose/commit/a0c3400063ec2081e896a4f5c63a3b8181777f75))
+* **deps:** update dependency rumdl to v0.4.5 ([5fbccb2](https://github.com/muhlba91/telegraf-output-kinesis-data-firehose/commit/5fbccb2f3e44354b63b46b5c90986e645f75beca))
+* **deps:** update dependency rumdl to v0.5.0 ([3109d06](https://github.com/muhlba91/telegraf-output-kinesis-data-firehose/commit/3109d06dd57d2935d80ad6fb7bad42243b1a349a))
+* **deps:** update github/codeql-action action to v4.39.7 ([23a2f1c](https://github.com/muhlba91/telegraf-output-kinesis-data-firehose/commit/23a2f1ca0381d958aa5e99884791bc83b05d1821))
+* **deps:** update golangci/golangci-lint-action action to v10 ([2342b4f](https://github.com/muhlba91/telegraf-output-kinesis-data-firehose/commit/2342b4f80b281bb846fe9c3ee9ba161d09213c3f))
+* **deps:** update googleapis/release-please-action digest to 27f1e90 ([0a3c11e](https://github.com/muhlba91/telegraf-output-kinesis-data-firehose/commit/0a3c11e42b0cb39079b92cf3a0d327a84e97b712))
+* **deps:** update googleapis/release-please-action digest to 551209b ([217e47a](https://github.com/muhlba91/telegraf-output-kinesis-data-firehose/commit/217e47aa1f92d5e5d0fb59cb5aac9075ccd0dbbc))
+* **deps:** update jdx/mise-action action to v5.6.1 ([d3c7d73](https://github.com/muhlba91/telegraf-output-kinesis-data-firehose/commit/d3c7d73b3ed82e55b635361c9dbb20b9fb8e85af))
+* **deps:** update jdx/mise-action action to v5.6.2 ([c9b5b1d](https://github.com/muhlba91/telegraf-output-kinesis-data-firehose/commit/c9b5b1d96d338397f0d6c2a895ac2f3a3ac904e6))
+* **deps:** update jdx/mise-action action to v5.7.0 ([71b7722](https://github.com/muhlba91/telegraf-output-kinesis-data-firehose/commit/71b772202bef2d985de41be6035132ccc9450567))
+* **deps:** update jdx/mise-action action to v5.7.1 ([cc5d7db](https://github.com/muhlba91/telegraf-output-kinesis-data-firehose/commit/cc5d7dbbd31a4e27c2cf03b4c834c978129b5d0a))
+* **deps:** update jdx/mise-action action to v5.8.0 ([13ed43c](https://github.com/muhlba91/telegraf-output-kinesis-data-firehose/commit/13ed43c3d6a14b731ffd3a9e286b59b9558de963))
+* **deps:** update jdx/mise-action action to v5.9.0 ([42692a9](https://github.com/muhlba91/telegraf-output-kinesis-data-firehose/commit/42692a986d9e79a14016f84ed22ebf79cbd1e430))
+* **deps:** update jdx/mise-action action to v5.9.1 ([6755273](https://github.com/muhlba91/telegraf-output-kinesis-data-firehose/commit/67552735cf1837ab33b66c887c18d9e943812124))
+* **deps:** update module github.com/influxdata/telegraf to v1.41.0 ([b30ee2c](https://github.com/muhlba91/telegraf-output-kinesis-data-firehose/commit/b30ee2c6d065ac9280ef4dec2847f1c93adc4047))
+* **deps:** update step-security/harden-runner action to v2.24.1 ([48cb12a](https://github.com/muhlba91/telegraf-output-kinesis-data-firehose/commit/48cb12a3f43d8c40d425c0fa99fc249c46e2c058))
+
 ## [3.6.3](https://github.com/muhlba91/telegraf-output-kinesis-data-firehose/compare/v3.6.2...v3.6.3) (2026-12-11)
 
 
